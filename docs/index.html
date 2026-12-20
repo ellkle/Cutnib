@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cutnib 是一款面向 Windows 11 的免费离线视频剪辑工具，支持多段剪切、画面裁剪、格式转换与文件复制。">
+<title>Cutnib · Windows 离线视频剪辑</title>
+<link rel="icon" href="Cutnib.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eef3ff;background:#11151d;font:16px/1.8 system-ui,"Microsoft YaHei UI",sans-serif}
+main,header,footer{width:min(1136px,90vw);margin:auto}header,nav,.brand,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:22px 0}header{border-bottom:1px solid #30394b}.brand{gap:10px;font-size:22px;font-weight:700}
+a{color:#86edd6;text-decoration:none}a:hover{text-decoration:underline}nav a{color:#d3daeb;font-size:14px}
+.hero{display:grid;grid-template-columns: .88fr 1.32fr;gap:5%;align-items:center;padding:74px 0}
+h1,h2,p{margin:0 0 18px}h1{font-size:clamp(34px,4vw,52px);line-height:1.26;letter-spacing:-.04em}h2{font-size:25px;line-height:1.45}p,li,footer{color:#b6c2d8}
+small{display:block;color:#8df1d7;font-size:14px;margin-bottom:18px}.shot{width:100%;height:auto;display:block;box-shadow:0 18px 42px #0004;border-radius:9px;border:1px solid #364055}
+.actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:24px 0}.primary{color:#101f25;background:#77e8d0;border-radius:7px;padding:9px 20px;font-weight:650}
+.note{font-size:14px;line-height:1.8;color:#a7b3c9}section+section,footer{border-top:1px solid #30394b}.steps{padding:48px 0}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0;list-style:none;counter-reset:step}
+li{counter-increment:step}li:before{content:"0" counter(step);display:block;color:#83ead4;letter-spacing:.08em;margin-bottom:8px;font-weight:700}
+kbd{font-family:inherit;border:1px solid #485269;border-radius:4px;padding:0 6px;color:white}footer{font-size:14px}
+@media(max-width:850px){.hero,ol{grid-template-columns:1fr;gap:24px}.hero{padding:40px 0}header{gap:12px}nav{gap:16px}.steps{padding:35px 0}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="Cutnib.ico" width="35" height="35" alt="">Cutnib</div>
+<nav><a href="https://github.com/ellkle/Cutnib/blob/main/docs/keys.md">快捷键</a><a href="https://github.com/ellkle/Cutnib/blob/main/docs/faq.md">常见问题</a><a href="https://github.com/ellkle/Cutnib">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div>
+<small>Windows 11 x64　/　免费使用　/　0.9.0 测试版</small>
+<h1>一段长录像，<br>只留想要的几秒。</h1>
+<p>沿着波形找到起点，框选要保留的画面。多个片段可以合成一条视频，也可以单独导出。全程离线，无需账号。</p>
+<div class="actions"><a class="primary" href="https://github.com/ellkle/Cutnib/blob/main/docs/guide.md">阅读使用手册</a><a href="https://github.com/ellkle/Cutnib/issues/new?template=feedback.md">反馈问题 ↗</a></div>
+<p class="note">当前暂未开放安装包下载。第三方组件的分发许可仍在核查中，可在 <a href="https://github.com/ellkle/Cutnib/releases">Releases</a> 查看后续版本。</p>
+</div>
+<a href="editor.png" aria-label="查看编辑器原图"><img src="editor.png" class="shot" width="1120" height="800" alt="Cutnib 时间轴上的两个保留片段与真实波形"></a>
+</section>
+<section class="steps"><h2>从打开视频到导出</h2>
+<ol><li>拖入视频，按空格暂停。用左右方向键逐帧微调播放位置。</li>
+<li>按 <kbd>I</kbd> 和 <kbd>O</kbd> 标记起止。需要竖屏时，可以在<a href="crop.png">画面上直接裁剪</a>。</li>
+<li>按 <kbd>Ctrl</kbd> + <kbd>S</kbd> 保存。也可在<a href="export.png">导出选项</a>中选择格式与大小上限，原片保持不变。</li></ol></section>
+</main>
+<footer><span>Cutnib · 视频在本机处理</span><a href="https://github.com/ellkle/Cutnib/issues">查看已反馈的问题 ↗</a></footer>
+</body></html>
